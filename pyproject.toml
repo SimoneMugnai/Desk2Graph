@@ -1,0 +1,22 @@
+[project]
+name = "Neo4j-Desktop-Graph"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "black>=26.1.0",
+    "neo4j>=6.1.0",
+    "python-dotenv>=1.2.2",
+    "ruff>=0.15.4",
+    "uv>=0.10.8",
+]
+
+
+[tool.black]
+line-length = 88
+
+[tool.isort]
+profile = "black"
+line_length = 88
+lint.select = ["E", "F", "I"]
